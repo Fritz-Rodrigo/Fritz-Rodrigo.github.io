@@ -12,3 +12,5 @@ platforms :windows, :jruby do
 end
 
 gem "wdm", "~> 0.2.0", :platforms => [:windows]
+
+gem "jekyll-compose", ">= 0.12.0", group: :jekyll_plugins
