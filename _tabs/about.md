@@ -5,8 +5,11 @@ order: 4
 ---
 
 Hi, I'm **Rodrigo Fritz**, a **Data Scientist** based in Mexico City.<br>
-I combine a rigorous foundation in physics and applied mathematics from the <br>
-**Instituto de Matemáticas, UNAM** with practical machine learning engineering.
+I hold a MSc in Applied Mathematics from Instituto de Matemáticas, UNAM,<br>
+and a BSc in Physics from Instituto de Ciencias Nucleares, UNAM.<br>
+My master's thesis deals with topological deep learning for geometric surfaces built around singular Lissajous knots,
+in the context of the **EuLearn project** and its database, code and publication.<br>
+I also have work experience in Data Science, and AI & ML Engineering.
 
 ## Focus & Interests
 - **Machine Learning & Deep Learning:** Designing, training, and deploying end-to-end ML models and neural network architectures.
@@ -19,9 +22,12 @@ I combine a rigorous foundation in physics and applied mathematics from the <br>
   Introduced the first surface dataset equitably representing a diversity of topological types, demonstrating that incorporating topological information significantly improves the performance of 3D neural network architectures.
 
 ## Background
-- **Experience:** AI & ML Engineering and Data Science roles.
-- **Education:** MSc Applied Mathematics & BSc Physics — **Universidad Nacional Autónoma de México (UNAM)**.
+- **Experience:** Data Science and AI & ML Engineering.
+- **Education:** MSc in Applied Mathematics & BSc in Physics, both from<br>Universidad Nacional Autónoma de México (UNAM).
 - **Languages:** Spanish (Native), English (Full Professional), German (Working), French (Limited).
+
+## Hobbies
+Playing musical instruments and sports, watching movies, and travelling.
 
 ## Get in Touch
 Feel free to explore my code on 
